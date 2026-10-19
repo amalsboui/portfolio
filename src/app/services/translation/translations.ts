@@ -30,7 +30,6 @@ export type TranslationKey =
   | 'about.insat'
   | 'about.certs'
   | 'about.focusText'
-  | 'about.locationText'
   // Contact
   | 'contact.title'
   | 'contact.description'
@@ -110,6 +109,8 @@ export type TranslationKey =
   // Skills - Categories
   | 'skills.cloud'
   | 'skills.iac'
+  | 'skills.security'
+  | 'skills.distributed'
   | 'skills.containers'
   | 'skills.cicd'
   | 'skills.observability'
@@ -204,10 +205,9 @@ export const translations: Record<TranslationKey, Record<Language, string>> = {
   'about.certified': { en: 'Certified', fr: 'Certifiée' },
   'about.focus': { en: 'Focus', fr: 'Spécialisation' },
   'about.location': { en: 'Based in', fr: 'Basée à' },
-  'about.insat': { en: 'INSAT, Tunisia', fr: 'INSAT, Tunisie' },
+  'about.insat': { en: 'INSAT', fr: 'INSAT, ' },
   'about.certs': { en: 'AWS SAA & Cloud Practitioner', fr: 'AWS SAA & Cloud Practitioner' },
   'about.focusText': { en: 'Cloud, DevOps, SRE', fr: 'Cloud, DevOps, SRE' },
-  'about.locationText': { en: 'Tunisia', fr: 'Tunisie' },
 
   // Contact
   'contact.title': { en: 'Contact', fr: 'Contact' },
@@ -414,19 +414,65 @@ export const translations: Record<TranslationKey, Record<Language, string>> = {
 
   // Skills
   'skills.title': { en: 'Skills', fr: 'Compétences' },
+
   // Skills - Categories
-  'skills.cloud': { en: 'Cloud Platforms', fr: 'Plateformes Cloud' },
-  'skills.iac': { en: 'Infrastructure as Code', fr: 'Infrastructure as Code' },
-  'skills.containers': { en: 'Containers & Orchestration', fr: 'Conteneurs & Orchestration' },
-  'skills.cicd': { en: 'CI/CD', fr: 'CI/CD' },
-  'skills.observability': { en: 'Observability & Monitoring', fr: 'Observabilité & Monitoring' },
-  'skills.networking': { en: 'Networking & Security', fr: 'Réseaux & Sécurité' },
-  'skills.databases': { en: 'Databases', fr: 'Bases de Données' },
-  'skills.os': { en: 'Operating Systems', fr: 'Systèmes d\'Exploitation' },
-  'skills.backend': { en: 'Backend Frameworks', fr: 'Frameworks Backend' },
-  'skills.frontend': { en: 'Frontend', fr: 'Frontend' },
-  'skills.languages': { en: 'Programming Languages', fr: 'Langages de Programmation' },
-  'skills.versioncontrol': { en: 'Version Control & Collaboration', fr: 'Contrôle de Version & Collaboration' },
+  'skills.cloud': {
+    en: 'Cloud Platforms',
+    fr: 'Plateformes Cloud'
+  },
+  'skills.iac': {
+    en: 'Infrastructure as Code',
+    fr: 'Infrastructure as Code'
+  },
+  'skills.containers': {
+    en: 'Containers & Orchestration',
+    fr: 'Conteneurs & Orchestration'
+  },
+  'skills.cicd': {
+    en: 'CI/CD & Automation',
+    fr: 'CI/CD & Automatisation'
+  },
+  'skills.security': {
+    en: 'Security & DevSecOps',
+    fr: 'Sécurité & DevSecOps'
+  },
+  'skills.observability': {
+    en: 'Observability & Monitoring',
+    fr: 'Observabilité & Supervision'
+  },
+  'skills.networking': {
+    en: 'Networking',
+    fr: 'Réseaux'
+  },
+  'skills.distributed': {
+    en: 'Messaging & Distributed Systems',
+    fr: 'Messagerie & Systèmes Distribués'
+  },
+  'skills.databases': {
+    en: 'Databases & Storage',
+    fr: 'Bases de Données & Stockage'
+  },
+  'skills.os': {
+    en: 'Operating Systems',
+    fr: "Systèmes d'Exploitation"
+  },
+  'skills.backend': {
+    en: 'Backend & APIs',
+    fr: 'Backend & API'
+  },
+  'skills.frontend': {
+    en: 'Frontend',
+    fr: 'Frontend'
+  },
+  'skills.languages': {
+    en: 'Programming Languages',
+    fr: 'Langages de Programmation'
+  },
+  'skills.versioncontrol': {
+    en: 'Version Control & Collaboration',
+    fr: 'Gestion de Versions & Collaboration'
+  },
+
 
   // Experience
   'experience.title': { en: 'Experience', fr: 'Expérience' },
