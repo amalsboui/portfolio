@@ -10,7 +10,7 @@
 
 ## Live Demo
 
-[amalsboui.vercel.app](https://amalsboui.vercel.app)
+[amalsboui.dev](https://amalsboui.dev)
 
 ## Overview
 
